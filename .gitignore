@@ -1,0 +1,23 @@
+# VS Code
+.vscode/
+
+# Arduino temporary files
+*.tmp
+*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
